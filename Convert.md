@@ -1,13 +1,13 @@
 
 # Set text before and after
 
-| Data in | Data out |     |
+| Data in | Data out |![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/00Main.png)     |
 | --- | --- | --- |
 | Sample data 1<br>Sample data 2    | Console.WriteLine("Sample data 1");<br>Console.WriteLine("Sample data 2");    | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/01TextBeforeAndAfter.png)    |
 ***
 
 # Replace data
-| Data in | Data out |     |
+| Data in | Data out | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/00Main.png)     |
 | --- | --- | --- |
 | Sample data 1<br>Sample data 2    | Sample Row 1<br>Sample Row 2    | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/02ReplaceData.png)    |
 
