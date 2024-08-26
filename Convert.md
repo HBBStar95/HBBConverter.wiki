@@ -16,3 +16,8 @@
 | --- | --- | --- |
 | Sample data 1<br>Sample data 2    | ple Row 1<br>ple Row 2    | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/03Trim.png)    |
 
+# Flip text around
+| Data in | Data out | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/00Main.png)     |
+| --- | --- | --- |
+| Sample data 1<br>Sample data 2    | 1 data Sample<br>2 data Sample    | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/04FlipTextAround.png)    |
+
