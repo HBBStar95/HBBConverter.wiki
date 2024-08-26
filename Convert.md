@@ -2,6 +2,5 @@
 
 | Data in | Data out |     |
 | --- | --- | --- |
- Sample data 1    Console.WriteLine("Sample data 1");     
-| Sample data 2    | Console.WriteLine("Sample data 2");    |     |
+| Sample data 1<br>Sample data 2    | Console.WriteLine("Sample data 1");<br>Console.WriteLine("Sample data 2");    |     |
 | --- | --- | --- |
