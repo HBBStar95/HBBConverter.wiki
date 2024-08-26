@@ -12,14 +12,14 @@
 <table style="width:100%;">
   <thead>
     <tr>
-      <th>Kolonne 1</th>
-      <th>Kolonne 2</th>
-      <th>Kolonne 3</th>
+      <th>Data In</th>
+      <th>Data Out</th>
+      <th>Image</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>Data 1</td>
+      <td>Sample data 1</td>
       <td>Data 2</td>
       <td>Data 3</td>
     </tr>
