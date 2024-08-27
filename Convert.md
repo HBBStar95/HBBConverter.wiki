@@ -25,3 +25,8 @@
 | Data in | Data out | <b>Main</b>     |
 | --- | --- | --- |
 | a=b;<br>aa=bb;    | b=a;<br>bb=aa;    | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/05FlitTextChangRowEnd.png)    |
+
+# Get sub string form text.
+| Data in | Data out | <b>Main</b>     |
+| --- | --- | --- |
+| private void update {get;set}<br>private void upgrade {get;set}    | update<br>upgrade    | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/06GetSubStringFromText.png)    |
