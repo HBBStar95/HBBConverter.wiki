@@ -30,3 +30,12 @@
 | Data in | Data out | <b>Main</b>     |
 | --- | --- | --- |
 | private void update {get;set}<br>private void upgrade {get;set}    | update<br>upgrade    | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/06GetSubStringFromText.png)    |
+
+# Get sub string form text, and set pre and rear text.
+| Data in | Data out | <b>Main</b>     |
+| --- | --- | --- |
+| Sample data 1<br>Sample data 2    | "data 1";<br>"data 2";    | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/07GetSubStringAndSetPreAndRear.png)    |
+
+
+
+
