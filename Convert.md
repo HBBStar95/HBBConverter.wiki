@@ -69,8 +69,14 @@ This is an example, can be combined with all other filters.
 | Sample data 1<br>Sample data 2    | Console.WriteLine("Sample data 1");    | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/13SelectOnlyRowsContainingIgnoreOtherRows.png)|Example<br>![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/01TextBeforeAndAfter.png)|
 
 # Sum all numbers in the rows
-| Data in | Data out | <b>Clip</b>     |
+| Data in | Data out | <b>Miscellaneous</b>     |
 | --- | --- | --- |
 | Sample data 1<br>Sample data 2<br>    | Sample data 1<br>Sample data 2<br>Total : 3,00    | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/14SumNumbersInRows.png)|
+
+# Sum all numbers in the rows
+| Data in | Data out | <b>Miscellaneous</b>     |
+| --- | --- | --- |
+| Sample data     | Sample data 1<br>Sample data 2<br>Sample data 3<br>Sample data 4<br>Sample data 5<br>Sample data 6<br>Sample data 7<br>Sample data 8<br>Sample data 9<br>Sample data 10    | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/15InsertConsecutiveNoAfter.png)|
+
 
 
