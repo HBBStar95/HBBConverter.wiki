@@ -1,14 +1,14 @@
 Welcome to the HBBConverter wiki!
 
-- ### https://github.com/HBBStar95/HBBConverter/wiki/Flip-text-around
-- ### https://github.com/HBBStar95/HBBConverter/wiki/Get-sub-string-form-text
-- ### https://github.com/HBBStar95/HBBConverter/wiki/Get-sub-string-form-text
-- ### https://github.com/HBBStar95/HBBConverter/wiki/Insert-consecutive-no.
-- ### https://github.com/HBBStar95/HBBConverter/wiki/Replace-data
-- ### https://github.com/HBBStar95/HBBConverter/wiki/Select-only-rows-containing.
-- ### https://github.com/HBBStar95/HBBConverter/wiki/Set-text-before-and-after
-- ### https://github.com/HBBStar95/HBBConverter/wiki/Sum-all-numbers-in-the-rows
-- ### https://github.com/HBBStar95/HBBConverter/wiki/Trim
+- https://github.com/HBBStar95/HBBConverter/wiki/Flip-text-around
+- https://github.com/HBBStar95/HBBConverter/wiki/Get-sub-string-form-text
+- https://github.com/HBBStar95/HBBConverter/wiki/Get-sub-string-form-text
+- https://github.com/HBBStar95/HBBConverter/wiki/Insert-consecutive-no.
+- https://github.com/HBBStar95/HBBConverter/wiki/Replace-data
+- https://github.com/HBBStar95/HBBConverter/wiki/Select-only-rows-containing.
+- https://github.com/HBBStar95/HBBConverter/wiki/Set-text-before-and-after
+- https://github.com/HBBStar95/HBBConverter/wiki/Sum-all-numbers-in-the-rows
+- https://github.com/HBBStar95/HBBConverter/wiki/Trim
 
 
 
