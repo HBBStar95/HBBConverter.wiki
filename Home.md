@@ -25,22 +25,6 @@ HBB Converter is a versatile text processing tool designed to streamline text ma
 
 HBB Converter provides robust, flexible solutions for text editing, allowing you to efficiently handle a wide range of text processing tasks with ease.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-HBB Converter
 ======
 
 ## Easy Installation
@@ -50,9 +34,5 @@ Download file and run it, no installation.
 - [English](https://github.com/HBBStar95/HBBConverter/Translate\en-GB.ini)
 - [Spanish](https://github.com/HBBStar95/HBBConverter/Translate\es-ES.ini) 
 - [Danish](https://github.com/HBBStar95/HBBConverter/Translate\da-DK.ini) 
-
-
-
-
 
 ![](https://github.com/HBBStar95/HBBConverter/blob/main/Screenshots/Win-Screenshot01.png)
