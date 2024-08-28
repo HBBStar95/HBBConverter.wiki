@@ -13,7 +13,7 @@ Welcome to the HBBConverter wiki!
 
 
 
-[Download binary file](https://github.com/HBBStar95/HBBConverter/tree/main/Release)
+[Download binary file](https://github.com/HBBStar95/HBBConverter/tree/main/Release) (Win/Linux)
 
 
 ![](https://github.com/HBBStar95/HBBConverter/blob/main/Screenshots/Win-Screenshot01.png)
