@@ -5,7 +5,7 @@ HBB Converter
 ======
 
 ## Features 
-## For each line that you have added
+### For each line that you have added
 - Add fixed text in front of your entered text
 - Add fixed text after your entered text
 - Replace text with new text
