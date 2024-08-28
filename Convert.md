@@ -18,12 +18,6 @@
 
 
 
-# Clip text, from start to match and from match to end of line.
-| Data in | Data out | <b>Clip</b>     |
-| --- | --- | --- |
-| Sample data 1<br>Sample data 2    | data<br>data    | ![](https://github.com/HBBStar95/HBBConverter/blob/main/Wiki/09ClipText.png)|
-
-
 
 
 
