@@ -25,7 +25,7 @@ HBB Converter is a versatile text processing tool designed to streamline text ma
 
 HBB Converter provides robust, flexible solutions for text editing, allowing you to efficiently handle a wide range of text processing tasks with ease.
 
-======
+====
 
 ## Easy Installation
 Download file and run it, no installation.
