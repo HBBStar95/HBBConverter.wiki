@@ -1,6 +1,6 @@
 Welcome to the HBBConverter wiki!
 
-[![N|Solid](HBBConverter.ico)](https://github.com/HBBStar95/HBBConverter)
+[](https://github.com/HBBStar95/HBBConverter/HBBConverter.ico)
 HBB Converter
 ======
 **Convert each row**
