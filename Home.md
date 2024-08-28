@@ -1,7 +1,6 @@
 Welcome to the HBBConverter wiki!
 
-[](hh)
-
+- [Clip out text](https://github.com/HBBStar95/HBBConverter/wiki/Clip-out-text)
 - [Flip text around](https://github.com/HBBStar95/HBBConverter/wiki/Flip-text-around)
 - [Get sub string-form-text](https://github.com/HBBStar95/HBBConverter/wiki/Get-sub-string-form-text)
 - [Get sub string-form-text](https://github.com/HBBStar95/HBBConverter/wiki/Get-sub-string-form-text)
