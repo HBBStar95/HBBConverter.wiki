@@ -3,7 +3,6 @@ Welcome to the HBBConverter wiki!
 ![](https://github.com/HBBStar95/HBBConverter/blob/main/HBBConverter.ico)
 HBB Converter
 ======
-**Convert each row**
 
 ## Features 
 ## For each line that you have added
