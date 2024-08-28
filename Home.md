@@ -1,6 +1,7 @@
 Welcome to the HBBConverter wiki!
 
-![](https://github.com/HBBStar95/HBBConverter/blob/main/HBBConverter.ico) # HBB Converter
+![](https://github.com/HBBStar95/HBBConverter/blob/main/HBBConverter.ico) 
+# HBB Converter
 
 HBB Converter is a versatile text processing tool designed to streamline text manipulation tasks, making it ideal for users who need to automate text formatting, extraction, and transformation. With a wide range of features, HBB Converter allows users to customize and control text editing with precision and efficiency.
 
