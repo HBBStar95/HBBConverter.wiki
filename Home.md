@@ -25,15 +25,14 @@ HBB Converter
 
 ## Easy Installation
 Download file and run it, no installation.
-- [Windows bin file v1.0.6](https://github.com/HBBStar95/HBBConverter/blob/main/Release/v1.0.6/x86-64/Win/)
-- [Linux bin file v1.0.6](https://github.com/HBBStar95/HBBConverter/blob/main/Release/v1.0.6/x86-64/Linux/)
+- [Download binary file](https://github.com/HBBStar95/HBBConverter/tree/main/Release) (Win/Linux)
 ## Language
 - [English](https://github.com/HBBStar95/HBBConverter/Translate\en-GB.ini)
 - [Spanish](https://github.com/HBBStar95/HBBConverter/Translate\es-ES.ini) 
 - [Danish](https://github.com/HBBStar95/HBBConverter/Translate\da-DK.ini) 
 
 
-[Download binary file](https://github.com/HBBStar95/HBBConverter/tree/main/Release) (Win/Linux)
+
 
 
 ![](https://github.com/HBBStar95/HBBConverter/blob/main/Screenshots/Win-Screenshot01.png)
