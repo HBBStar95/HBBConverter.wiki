@@ -1,5 +1,6 @@
-How to install other languages ​​in program.
+How to Install Additional Languages in the Program
 
-Translation is in an ini file. Which is located in a folder
-- ~HBBConverter (Linux)
--  C:\Users\xxxx\AppData\Roaming\HBBConverter (Windows)
+Translations are stored in an .ini file, which can be found in the following directories:
+
+- For Linux: ~HBBConverter
+- For Windows: C:\Users\xxxx\AppData\Roaming\HBBConverter
