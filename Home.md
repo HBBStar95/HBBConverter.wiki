@@ -1,6 +1,6 @@
 Welcome to the HBBConverter wiki!
 
-[](https://github.com/HBBStar95/HBBConverter/HBBConverter.ico)
+![](https://github.com/HBBStar95/HBBConverter/blob/main/HBBConverter.ico)
 HBB Converter
 ======
 **Convert each row**
@@ -50,5 +50,4 @@ Download file and run it, no installation.
 [Download binary file](https://github.com/HBBStar95/HBBConverter/tree/main/Release) (Win/Linux)
 
 
-![](https://github.com/HBBStar95/HBBConverter/blob/main/HBBConverter.ico)
 ![](https://github.com/HBBStar95/HBBConverter/blob/main/Screenshots/Win-Screenshot01.png)
